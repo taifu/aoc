@@ -33,7 +33,7 @@ b?g??
     def test_part_1(self) -> None:
         self.assertEqual(16, day.solve1(self.data_example))
 
-    def _test_part_2(self) -> None:
+    def test_part_2(self) -> None:
         self.assertEqual(16, day.solve2(self.data_example_2))
 
     def test_solutions(self) -> None:
