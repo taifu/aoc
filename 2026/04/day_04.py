@@ -8,8 +8,6 @@ class Barcode:
 
     @property
     def instructions(self):
-        #if self.code == '??bg?v??':
-            #import pdb; pdb.set_trace()
         at_least = len(set(self.code.replace('?', '')))
         if at_least < 2:
             return 1
@@ -23,9 +21,7 @@ class Barcode:
                 for same in range(check):
                     if pos + same >= self.length:
                         return len(part)
-                    if self.code[pos + same] == '?':
-                        continue
-                    if part[same] == self.code[pos + same]:
+                    if self.code[pos + same] == '?' or part[same] == self.code[pos + same]:
                         continue
                     if part[same] == '?':
                         part = part[:same] + self.code[pos + same] +  part[same + 1:]
