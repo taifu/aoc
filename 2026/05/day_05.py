@@ -35,7 +35,7 @@ def load(data):
     return tuple(Button(line) for line in data.strip().split(' '))
 
 
-def explore(buttons, presses, value):
+def explore(buttons, value):
     numbers = set()
     for button in buttons:
         numbers.add(button.act(value))
@@ -47,7 +47,7 @@ def count(buttons):
     numbers = set()
     while paths:
         presses, value = paths.popleft()
-        new_numbers = explore(buttons, presses, value)
+        new_numbers = explore(buttons, value)
         if presses > 1:
             for value in new_numbers:
                 paths.append((presses - 1, value))
@@ -63,7 +63,7 @@ def count2(buttons):
         presses, value = paths.popleft()
         if value not in visited:
             visited.add(value)
-            new_numbers = explore(buttons, presses, value)
+            new_numbers = explore(buttons, value)
             for value in new_numbers:
                 if value < 10000:
                     paths.append((presses + 1, value))

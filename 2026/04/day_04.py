@@ -31,7 +31,7 @@ class Barcode:
                 if not ok:
                     break
                 pos += len(part)
-            if ok:
+            if ok: # pyright: ignore[reportPossiblyUnboundVariable]
                 return len(part)
         return len(self.code)
 

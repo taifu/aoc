@@ -41,7 +41,7 @@ def count_steps(steps: Steps) -> int:
 
 def count_steps2(steps: Steps) -> int:
     steps_count = dict(Counter(steps))
-    length = 0
+    length = step = 0
     start = WAYPOINTS[0]
     while steps_count:
         for step in MAXS[start]:
