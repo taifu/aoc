@@ -6,7 +6,7 @@ points = dict((n, tuple(int(p.strip()) for p in l.strip().split(",")))
 X, Y = [max(p[0] for p in points.values()) + 1, max(p[1] for p in points.values()) + 1]
 
 border = set()
-areas = defaultdict(int)
+areas: defaultdict[int, int] = defaultdict(int)
 less10000 = 0
 
 for x in range(X + 1):

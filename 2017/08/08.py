@@ -1,4 +1,4 @@
-registers = {}
+registers: dict[str, int] = {}
 
 max_v = 0
 

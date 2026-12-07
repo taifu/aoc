@@ -94,7 +94,7 @@ if __name__ == "__main__":
     universe = Universe(scans)
     step = 0
     AXIS = list(range(len(universe_start.moons[0].positions)))
-    LOOPS = [None for n in AXIS]
+    LOOPS: list[int | None] = [None for n in AXIS]
     while True:
         abs_pos, abs_vel = universe.abs_pos, universe.abs_vel
         universe.evolve()

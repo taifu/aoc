@@ -1,4 +1,4 @@
-import Queue
+import queue as Queue
 from threading import Thread
 
 
@@ -55,8 +55,8 @@ def execute(program, registers, queue_send=None, queue_receive=None):
 program, registers = [l.strip().split(" ") for l in open("input").readlines()], {'p': 0}
 print(execute(program, registers))
 
-q0 = Queue.Queue()
-q1 = Queue.Queue()
+q0: Queue.Queue[int] = Queue.Queue()
+q1: Queue.Queue[int] = Queue.Queue()
 
 register0 = {'p': 0, 'x': 0, 'z': 0}
 register1 = {'p': 1, 'x': 1, 'z': 0}

@@ -64,6 +64,6 @@ while True:
         print(next_tot)
     next_diff = next_tot - last_tot
     if next_diff == last_diff:
-        print(next_tot + last_diff * (50000000000 - gen))
+        print(next_tot + next_diff * (50000000000 - gen))
         break
     last_tot, last_diff = next_tot, next_diff

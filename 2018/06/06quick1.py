@@ -24,7 +24,7 @@ def draw(grid):
 
 
 
-areas = defaultdict(int)
+areas: defaultdict[int, int] = defaultdict(int)
 mapped = set()
 border = set()
 

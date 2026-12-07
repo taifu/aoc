@@ -1,6 +1,6 @@
 from collections import defaultdict
 
-all_shifts, shift, guard = defaultdict(list), None, None
+all_shifts, shift, guard = defaultdict(list), None, ""
 
 for line in sorted(open("input.txt").readlines()):
     # Format:
@@ -12,7 +12,6 @@ for line in sorted(open("input.txt").readlines()):
     if action[0] == "#":
         if shift is not None:
             all_shifts[guard].append(shift)
-            minutes = sum((y - x) for x, y in shift)
         guard, shift = action[1:], []
     elif action == "asleep":
         sleep = int(time[3:])
@@ -21,9 +20,9 @@ for line in sorted(open("input.txt").readlines()):
     else:
         raise Exception(action)
 
-minutes = defaultdict(lambda: defaultdict(int))
-sleepy_guard1, most_minutes1, best_minute1 = None, 0, 0
-sleepy_guard2, most_minutes2, best_minute2 = None, 0, 0
+minutes: defaultdict[str, defaultdict[int, int]] = defaultdict(lambda: defaultdict(int))
+sleepy_guard1, most_minutes1, best_minute1 = "", 0, 0
+sleepy_guard2, most_minutes2, best_minute2 = "", 0, 0
 
 for guard, shifts in all_shifts.items():
     total_minutes = 0

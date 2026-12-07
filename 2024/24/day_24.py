@@ -83,6 +83,7 @@ class Solution:
             if n == 0:
                 calc, order = self.compute(values)
             else:
+                assert order is not None
                 calc = self.compute_order(values, order)
             if calc == NO_CALC:
                 return UNABLE

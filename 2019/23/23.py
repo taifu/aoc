@@ -120,7 +120,7 @@ if __name__ == "__main__":
             computer.run()
         except StopException:
             pass
-    packets = defaultdict(list)
+    packets: defaultdict[int, list[tuple[int, int]]] = defaultdict(list)
     found = False
     while not found:
         idle = True
@@ -153,5 +153,5 @@ if __name__ == "__main__":
                                 break
                         packets[k].append((x, y))
         if idle and 255 in packets:
-            data = packets[255][-1]
-            computers[0].set_input(list(data))
+            last = packets[255][-1]
+            computers[0].set_input(list(last))

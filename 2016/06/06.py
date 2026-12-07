@@ -1,6 +1,6 @@
 from collections import Counter
 
-counts = [[] for i in range(8)]
+counts: list[list[str]] = [[] for i in range(8)]
 
 for line in open("input").readlines():
     for i, c in enumerate(line.strip()):

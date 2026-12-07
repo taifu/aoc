@@ -35,6 +35,6 @@ class TestDay(unittest.TestCase):
         self.assertEqual(25272, day.solve2(self.data_example))
 
     def test_solutions(self) -> None:
-        day.playground = None
+        setattr(day, "playground", None)
         self.assertEqual(day.solve1(self.data), 123234)
         self.assertEqual(day.solve2(self.data), 9259958565)

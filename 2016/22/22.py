@@ -1,6 +1,7 @@
 from collections import deque
+from typing import Any
 
-data = [[parts.split("-")[-2:] if i == 0 else parts for i, parts in enumerate(l.strip().split())] for l in open("input").readlines()[2:]]
+data: list[list[Any]] = [[parts.split("-")[-2:] if i == 0 else parts for i, parts in enumerate(l.strip().split())] for l in open("input").readlines()[2:]]
 
 disks = dict(((int(x[1:]), int(y[1:])), [int(used[:-1]), int(avail[:-1])]) for [x, y], _, used, avail, _ in data)
 

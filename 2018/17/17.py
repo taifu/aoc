@@ -14,7 +14,7 @@ y=13, x=498..504
 """
 
 
-SPRING, SAND, CLAY, WATER, FILLED = "+.#|~"
+SPRING, SAND, CLAY, WATER, FILLED = tuple("+.#|~")
 LEFT, DOWN, RIGHT = -1, 0, 1
 
 

@@ -53,7 +53,7 @@ class Scanner:
 
 
 class Scanners:
-    cache = {}
+    cache: dict[str, tuple[set, list]] = {}
 
     def __init__(self, data):
         self.data = data

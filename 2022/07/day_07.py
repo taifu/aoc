@@ -1,5 +1,5 @@
 class Item:
-    dirs = set()
+    dirs: set["Item"] = set()
 
     def __init__(self, father=None, size = 0, directory=True):
         self.father = father

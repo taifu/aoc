@@ -39,7 +39,7 @@ data = open("input.txt").read()
 deps, tasks = read_tasks(data, load)
 order = []
 while deps:
-    done = None
+    done = ""
     for task, dur in tasks:
         if task not in deps:
             done = task
@@ -53,7 +53,7 @@ print("".join(order))
 
 # Star 1
 deps, tasks = read_tasks(data, load)
-doing = {}
+doing: dict[str, int] = {}
 tick = 0
 while deps or tasks or doing:
     for task, dur in tasks[:]:

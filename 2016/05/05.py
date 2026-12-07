@@ -3,7 +3,7 @@ import hashlib
 door = u"ffykfhsq"
 
 pwd = ""
-pwd2 = [0]*8
+pwd2 = [""] * 8
 
 i = 0
 found = 0
@@ -17,7 +17,7 @@ while len(pwd) < 8 or found < 8:
             pwd += dig[5]
         if dig[5] in "01234567":
             pos = int(dig[5])
-            if pwd2[pos] == 0:
+            if pwd2[pos] == "":
                 found += 1
                 pwd2[pos] = dig[6]
     i += 1

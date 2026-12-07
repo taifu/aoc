@@ -1,5 +1,5 @@
 class Trench:
-    cache = {}
+    cache: dict[tuple[tuple[int, ...], tuple[int, ...]], tuple[int, int]] = {}
 
     def __init__(self, data):
         target_x = tuple(int(p) for p in data.split("x=")[1].split(",")[0].split(".."))

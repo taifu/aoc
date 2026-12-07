@@ -135,6 +135,7 @@ if __name__ == "__main__":
             if outside[y][x] == outside[y + 1][x] == outside[y - 1][x] == outside[y][x + 1] == outside[y][x - 1] == SCAFFOLD:
                 intersections.add((x, y))
     print(sum((x * y) for x, y in intersections))
+    assert position is not None
     movements = []
     step = turns = 0
     while True:
@@ -221,7 +222,7 @@ if __name__ == "__main__":
                     break
             else:
                 moves = []
-                found = {}
+                found: dict[str, str] = {}
                 steps = []
                 name = ord('A')
                 for item in solution:

@@ -1,9 +1,7 @@
 from collections import defaultdict
 
 weights = {}
-balances = {}
-
-balances = {}
+balances: dict[str, int] = {}
 which_childs = {}
 which_father = {}
 levels = defaultdict(list)

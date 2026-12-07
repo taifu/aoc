@@ -1,5 +1,3 @@
-from itertools import izip
-
 A = 116
 B = 299
 
@@ -23,7 +21,7 @@ def gen2(start, factor, filt):
 
 def count_matches(a, b, max_p):
   points = 0
-  for n, (x, y) in enumerate(izip(a, b)):
+  for n, (x, y) in enumerate(zip(a, b)):
       if n >= max_p:
           break
       if x == y:
@@ -33,12 +31,12 @@ def count_matches(a, b, max_p):
 a = gen(A, Af)
 b = gen(B, Bf)
 
-#print count_matches(a, b, 40000000)
+#print(count_matches(a, b, 40000000))
 
 a = gen2(A, Af, 4)
 b = gen2(B, Bf, 8)
 
-#print count_matches(a, b, 5000000)
+#print(count_matches(a, b, 5000000))
 
 def puppyfriendly1(A, B):
     a, b = A, B
@@ -70,5 +68,5 @@ def puppyfriendly2(A, B):
             result += 1
     return result
 
-print puppyfriendly1(A, B)
-print puppyfriendly2(A, B)
+print(puppyfriendly1(A, B))
+print(puppyfriendly2(A, B))

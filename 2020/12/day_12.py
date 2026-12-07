@@ -2,8 +2,8 @@ import math
 
 
 POINTS = "ESWN"
-EAST, SOUTH, WEST, NORTH = POINTS
-FORWARD, RIGHT, LEFT = "FRL"
+EAST, SOUTH, WEST, NORTH = tuple(POINTS)
+FORWARD, RIGHT, LEFT = tuple("FRL")
 
 
 def parse(data):

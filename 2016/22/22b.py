@@ -67,7 +67,7 @@ def find_path(start, end, obst=None):
 
 start = (0, 0)
 goal = (lx-1, 0)
-empty = (None, None)
+empty: tuple[int | None, int | None] = (None, None)
 for key in d_nodes:
     if d_nodes[key]['used'] == 0:
         empty = key

@@ -12,16 +12,16 @@ print(right)
 
 wrong = right = 0
 
-side = []
+sides: list[list[int]] = []
 for l in open("input", "r").readlines():
-    side.append([int(s) for s in l.split()])
-    if len(side) == 3:
+    sides.append([int(s) for s in l.split()])
+    if len(sides) == 3:
         for n in range(3):
-            if side[0][n] >= side[1][n] + side[2][n] or side[1][n] >= side[0][n] + side[2][n] or side[2][n] >= side[1][n] + side[0][n]:
+            if sides[0][n] >= sides[1][n] + sides[2][n] or sides[1][n] >= sides[0][n] + sides[2][n] or sides[2][n] >= sides[1][n] + sides[0][n]:
                 wrong += 1
             else:
                 right += 1
-        side = []
+        sides = []
 
 print(right)
 

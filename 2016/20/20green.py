@@ -1,6 +1,8 @@
 blacklist = set()
 
-[blacklist.add(tuple([int(i) for i in l.strip().split('-')])) for l in open('input')]
+for l in open('input'):
+    start, end = (int(i) for i in l.strip().split('-'))
+    blacklist.add((start, end))
 
 curmax = 0
 found = False

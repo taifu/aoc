@@ -1,6 +1,6 @@
 instructions = [i.strip() for i in open("input").readlines()]
 
-bots = {}
+bots: dict[str, list[int]] = {}
 gives = {}
 
 for instruction in instructions[:]:
