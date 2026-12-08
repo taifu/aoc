@@ -1,0 +1,3 @@
+Seed: pwbtjcvn
+Password start: 1344
+Password length: 16
