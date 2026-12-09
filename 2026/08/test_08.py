@@ -19,4 +19,4 @@ Password length: 8
 
     def test_solutions(self) -> None:
         self.assertEqual(day.solve1(self.data), "tpnvcjwbjtbvcjtp")
-        #self.assertEqual(day.solve2(self.data), "13215,14202")
+        self.assertEqual(day.solve2(self.data), "vbtjwbpnjcjwbpnv")
