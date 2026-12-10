@@ -46,6 +46,6 @@ class TestDay(unittest.TestCase):
 ########
 """))
 
-    def _test_solutions(self) -> None:
+    def test_solutions(self) -> None:
         self.assertEqual(day.solve1(self.data), 40356020224)
         self.assertEqual(day.solve2(self.data), 775617024)
