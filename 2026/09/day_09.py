@@ -98,10 +98,10 @@ SHAPE_DIRS = {
 
 class Loop(Grid):
     def __init__(self, data: str):
-        self.blocked: set[frozenset[tuple[int, int]]] = set()
+        self.blocked = set()
         super().__init__(data)
         self.other = {pos: pos for pos, char in self.grid.items() if char != OBS}
-        self.joined: set[frozenset[tuple[int, int]]] = set()
+        self.joined = set()
         while True:
             blocked = len(self.blocked)
             for (x, y), char in self.new_grid.items():
