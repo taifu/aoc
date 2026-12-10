@@ -60,6 +60,8 @@ class Region:
                     for n, (x, y) in enumerate(robot)
                 )
                 if dist + 1 < migliore.get(nuovo, float('inf')):
+                # test_part2_b così fallisce
+                # if nuovo not in migliore:
                     migliore[nuovo] = dist + 1
                     heapq.heappush(coda, (dist + 1 + h(nuovo), dist + 1, nuovo))
         return -1
