@@ -1,6 +1,3 @@
-import operator
-
-
 INF = float('inf')
 
 
